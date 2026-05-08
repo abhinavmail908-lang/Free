@@ -1,0 +1,16 @@
+{
+  "short_name": "Abhi AI",
+  "name": "Abhi AI - Advanced Assistant",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1698/1698535.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#D97706",
+  "background_color": "#FBF9F6"
+}

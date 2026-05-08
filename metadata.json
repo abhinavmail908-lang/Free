@@ -1,0 +1,6 @@
+{
+  "name": "Abhi AI",
+  "description": "A sophisticated AI assistant inspired by Claude, powered by Gemini. Features multimodal analysis, image/video generation, and web search grounding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Chat", "Image Generation", "Video Generation", "PDF Analysis", "Web Search"]
+}
